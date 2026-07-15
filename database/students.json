@@ -1,0 +1,282 @@
+{
+  "settings": {
+    "instituteName": "Fly High Institute",
+    "tagline": "Excellence in Higher Education & Competitive Coaching",
+    "address": "402, Pinnacle Horizon, MG Road, Sector 14, Near Metro Station, New Delhi - 110001",
+    "phone": "+91 98765 43210",
+    "email": "info@flyhighinstitute.edu.in",
+    "website": "https://www.flyhighinstitute.edu.in",
+    "upiId": "flyhigh.fees@icici",
+    "receiptFooter": "Thank you for joining Fly High Institute. Fees once paid are non-refundable under any circumstances. Keep this receipt safe for tax verification and ID card issuance.",
+    "theme": "dark"
+  },
+  "courses": [
+    { "id": "CRS-01", "name": "IIT-JEE Advanced Foundation", "duration": "2 Years", "fee": 120000, "batches": ["Morning Batch (A1)", "Evening Batch (A2)"] },
+    { "id": "CRS-02", "name": "NEET Medical Preparation", "duration": "2 Years", "fee": 135000, "batches": ["Morning Medical (M1)", "Target Batch (M2)"] },
+    { "id": "CRS-03", "name": "UPSC Civil Services Foundation", "duration": "1 Year", "fee": 95000, "batches": ["Weekend Special (W1)", "Regular Morning (U1)"] },
+    { "id": "CRS-04", "name": "Full Stack Web Development & AI", "duration": "6 Months", "fee": 65000, "batches": ["Evening Tech (T1)", "Weekend Bootcamp (T2)"] },
+    { "id": "CRS-05", "name": "Spoken English & Personality Dev", "duration": "3 Months", "fee": 15000, "batches": ["Batch E1", "Batch E2"] }
+  ],
+  "staff": [
+    { "id": "STF-101", "name": "Dr. Rajeshwar Sharma", "designation": "Senior Physics Faculty", "phone": "+91 98111 22334", "email": "r.sharma@flyhigh.edu.in", "subject": "Physics (JEE/NEET)", "salary": 85000, "status": "Active" },
+    { "id": "STF-102", "name": "Prof. Meenakshi Sundaram", "designation": "Head of Chemistry", "phone": "+91 98222 33445", "email": "m.sundaram@flyhigh.edu.in", "subject": "Organic & Inorganic Chemistry", "salary": 82000, "status": "Active" },
+    { "id": "STF-103", "name": "Arvind Kumar, B.Tech IIT Delhi", "designation": "Mathematics Mentor", "phone": "+91 98333 44556", "email": "arvind.k@flyhigh.edu.in", "subject": "Advanced Mathematics", "salary": 90000, "status": "Active" },
+    { "id": "STF-104", "name": "Priyanka Verma", "designation": "Tech Lead & AI Instructor", "phone": "+91 98444 55667", "email": "p.verma@flyhigh.edu.in", "subject": "Web Dev & JS", "salary": 75000, "status": "Active" }
+  ],
+  "students": [
+    {
+      "id": "FHI-2026-001",
+      "admissionNumber": "ADM/26/001",
+      "name": "Aarav Sharma",
+      "fatherName": "Vikas Sharma",
+      "motherName": "Pooja Sharma",
+      "gender": "Male",
+      "dob": "2008-04-15",
+      "age": 18,
+      "phone": "9876512345",
+      "whatsapp": "9876512345",
+      "email": "aarav.sharma@gmail.com",
+      "address": "Flat 104, Sunrise Apartments, Rohini Sector 9, New Delhi",
+      "course": "IIT-JEE Advanced Foundation",
+      "batch": "Morning Batch (A1)",
+      "faculty": "Arvind Kumar, B.Tech IIT Delhi",
+      "admissionDate": "2026-06-01",
+      "feeStructure": {
+        "courseFee": 120000,
+        "registrationFee": 5000,
+        "admissionFee": 10000,
+        "discount": 15000,
+        "lateFine": 0,
+        "totalPayable": 120000,
+        "paidAmount": 60000,
+        "remainingFees": 60000,
+        "installments": [
+          { "title": "1st Installment (At Admission)", "amount": 60000, "status": "Paid", "dueDate": "2026-06-01", "paidDate": "2026-06-01" },
+          { "title": "2nd Installment", "amount": 60000, "status": "Pending", "dueDate": "2026-09-01", "paidDate": "" }
+        ]
+      },
+      "emergencyContact": "9811234567",
+      "status": "Active",
+      "photo": "",
+      "signature": "",
+      "payments": [
+        {
+          "receiptId": "REC-2026-801",
+          "date": "2026-06-01",
+          "amount": 60000,
+          "mode": "UPI",
+          "reference": "UPI/615284001923/ICICI",
+          "remarks": "Admission fee & 1st semester tuition"
+        }
+      ],
+      "attendance": {
+        "2026-07-10": "Present",
+        "2026-07-11": "Present",
+        "2026-07-12": "Present",
+        "2026-07-13": "Absent",
+        "2026-07-14": "Present",
+        "2026-07-15": "Present"
+      }
+    },
+    {
+      "id": "FHI-2026-002",
+      "admissionNumber": "ADM/26/002",
+      "name": "Ananya Iyer",
+      "fatherName": "Suresh Iyer",
+      "motherName": "Lakshmi Iyer",
+      "gender": "Female",
+      "dob": "2007-09-22",
+      "age": 18,
+      "phone": "9123456789",
+      "whatsapp": "9123456789",
+      "email": "ananya.iyer@yahoo.com",
+      "address": "B-42, Vasant Kunj, Enclave 2, New Delhi",
+      "course": "NEET Medical Preparation",
+      "batch": "Morning Medical (M1)",
+      "faculty": "Prof. Meenakshi Sundaram",
+      "admissionDate": "2026-06-05",
+      "feeStructure": {
+        "courseFee": 135000,
+        "registrationFee": 5000,
+        "admissionFee": 10000,
+        "discount": 10000,
+        "lateFine": 0,
+        "totalPayable": 140000,
+        "paidAmount": 140000,
+        "remainingFees": 0,
+        "installments": [
+          { "title": "Full One-Time Payment", "amount": 140000, "status": "Paid", "dueDate": "2026-06-05", "paidDate": "2026-06-05" }
+        ]
+      },
+      "emergencyContact": "9876001122",
+      "status": "Active",
+      "photo": "",
+      "signature": "",
+      "payments": [
+        {
+          "receiptId": "REC-2026-802",
+          "date": "2026-06-05",
+          "amount": 140000,
+          "mode": "Bank Transfer",
+          "reference": "NEFT/HDFC20260605992",
+          "remarks": "Full upfront fee cleared"
+        }
+      ],
+      "attendance": {
+        "2026-07-10": "Present",
+        "2026-07-11": "Present",
+        "2026-07-12": "Present",
+        "2026-07-13": "Present",
+        "2026-07-14": "Present",
+        "2026-07-15": "Present"
+      }
+    },
+    {
+      "id": "FHI-2026-003",
+      "admissionNumber": "ADM/26/003",
+      "name": "Rohan Deshmukh",
+      "fatherName": "Anil Deshmukh",
+      "motherName": "Sunita Deshmukh",
+      "gender": "Male",
+      "dob": "2005-11-12",
+      "age": 20,
+      "phone": "9988776655",
+      "whatsapp": "9988776655",
+      "email": "rohan.desh@outlook.com",
+      "address": "12/A, Karol Bagh, Near Metro Pillar 114, New Delhi",
+      "course": "Full Stack Web Development & AI",
+      "batch": "Evening Tech (T1)",
+      "faculty": "Priyanka Verma",
+      "admissionDate": "2026-06-15",
+      "feeStructure": {
+        "courseFee": 65000,
+        "registrationFee": 2000,
+        "admissionFee": 3000,
+        "discount": 5000,
+        "lateFine": 500,
+        "totalPayable": 65500,
+        "paidAmount": 30000,
+        "remainingFees": 35500,
+        "installments": [
+          { "title": "Registration + 1st Installment", "amount": 30000, "status": "Paid", "dueDate": "2026-06-15", "paidDate": "2026-06-15" },
+          { "title": "2nd Installment", "amount": 35500, "status": "Overdue", "dueDate": "2026-07-15", "paidDate": "" }
+        ]
+      },
+      "emergencyContact": "9988112233",
+      "status": "Active",
+      "photo": "",
+      "signature": "",
+      "payments": [
+        {
+          "receiptId": "REC-2026-803",
+          "date": "2026-06-15",
+          "amount": 30000,
+          "mode": "Card",
+          "reference": "VISA/482910XXXXXX9912",
+          "remarks": "Initial installment payment"
+        }
+      ],
+      "attendance": {
+        "2026-07-10": "Present",
+        "2026-07-11": "Absent",
+        "2026-07-12": "Present",
+        "2026-07-13": "Present",
+        "2026-07-14": "Late",
+        "2026-07-15": "Present"
+      }
+    },
+    {
+      "id": "FHI-2026-004",
+      "admissionNumber": "ADM/26/004",
+      "name": "Sneha Patel",
+      "fatherName": "Dinesh Patel",
+      "motherName": "Bhavna Patel",
+      "gender": "Female",
+      "dob": "2006-02-18",
+      "age": 20,
+      "phone": "9811223344",
+      "whatsapp": "9811223344",
+      "email": "sneha.p@gmail.com",
+      "address": "C-112, Lajpat Nagar III, Near Central Market, New Delhi",
+      "course": "UPSC Civil Services Foundation",
+      "batch": "Regular Morning (U1)",
+      "faculty": "Dr. Rajeshwar Sharma",
+      "admissionDate": "2026-07-02",
+      "feeStructure": {
+        "courseFee": 95000,
+        "registrationFee": 5000,
+        "admissionFee": 5000,
+        "discount": 5000,
+        "lateFine": 0,
+        "totalPayable": 100000,
+        "paidAmount": 50000,
+        "remainingFees": 50000,
+        "installments": [
+          { "title": "Semester 1 Fee", "amount": 50000, "status": "Paid", "dueDate": "2026-07-02", "paidDate": "2026-07-02" },
+          { "title": "Semester 2 Fee", "amount": 50000, "status": "Pending", "dueDate": "2026-10-02", "paidDate": "" }
+        ]
+      },
+      "emergencyContact": "9811009988",
+      "status": "Active",
+      "photo": "",
+      "signature": "",
+      "payments": [
+        {
+          "receiptId": "REC-2026-804",
+          "date": "2026-07-02",
+          "amount": 50000,
+          "mode": "Cash",
+          "reference": "CASH/REC-804",
+          "remarks": "Received at institute cash counter"
+        }
+      ],
+      "attendance": {
+        "2026-07-10": "Present",
+        "2026-07-11": "Present",
+        "2026-07-12": "Present",
+        "2026-07-13": "Present",
+        "2026-07-14": "Present",
+        "2026-07-15": "Present"
+      }
+    }
+  ],
+  "exams": [
+    {
+      "id": "EXM-001",
+      "title": "Monthly Mock Test - July 2026",
+      "course": "IIT-JEE Advanced Foundation",
+      "batch": "Morning Batch (A1)",
+      "date": "2026-07-12",
+      "maxMarks": 300,
+      "subjects": ["Physics", "Chemistry", "Mathematics"],
+      "results": [
+        { "studentId": "FHI-2026-001", "studentName": "Aarav Sharma", "marks": { "Physics": 88, "Chemistry": 92, "Mathematics": 95 }, "total": 275, "percentage": 91.6, "grade": "A+" }
+      ]
+    },
+    {
+      "id": "EXM-002",
+      "title": "All India NEET Assessment Test 1",
+      "course": "NEET Medical Preparation",
+      "batch": "Morning Medical (M1)",
+      "date": "2026-07-14",
+      "maxMarks": 720,
+      "subjects": ["Physics", "Chemistry", "Biology"],
+      "results": [
+        { "studentId": "FHI-2026-002", "studentName": "Ananya Iyer", "marks": { "Physics": 160, "Chemistry": 170, "Biology": 350 }, "total": 680, "percentage": 94.4, "grade": "A+" }
+      ]
+    }
+  ],
+  "visitors": [
+    { "id": "VIS-01", "name": "Kiran Rao", "phone": "9898989898", "purpose": "Admission Enquiry for UPSC batch", "date": "2026-07-14", "followUpDate": "2026-07-18", "notes": "Interested in weekend batch. Provided fee brochure." },
+    { "id": "VIS-02", "name": "Manish Gupta", "phone": "9777777777", "purpose": "Enquiry for Son's IIT Coaching", "date": "2026-07-15", "followUpDate": "2026-07-17", "notes": "Son scored 94% in 10th. Wants scholarship assessment." }
+  ],
+  "expenses": [
+    { "id": "EXP-01", "category": "Rent & Maintenance", "amount": 45000, "date": "2026-07-01", "paymentMode": "Bank Transfer", "description": "July Month Premises Rent" },
+    { "id": "EXP-02", "category": "Electricity Bill", "amount": 12400, "date": "2026-07-05", "paymentMode": "UPI", "description": "BSES Rajdhani Power Bill June-July" },
+    { "id": "EXP-03", "category": "Study Material Printing", "amount": 28000, "date": "2026-07-08", "paymentMode": "Cheque", "description": "JEE & NEET Study modules Book 2 printing" }
+  ],
+  "announcements": [
+    { "id": "ANN-01", "title": "Independence Day Celebration & Scholarship Test", "date": "2026-07-14", "content": "Special Mega Scholarship test scheduled for August 15th. All active students and walk-in candidates can participate for up to 80% fee waiver." },
+    { "id": "ANN-02", "title": "Parent-Teacher Meeting (PTM) Schedule", "date": "2026-07-10", "content": "PTM for Morning Batch (A1) and Medical Batch (M1) will be held on coming Sunday from 10:00 AM to 1:00 PM." }
+  ]
+}
