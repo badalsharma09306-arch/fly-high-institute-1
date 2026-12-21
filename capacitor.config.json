@@ -1,0 +1,14 @@
+{
+  "appId": "com.flyhighinstitute.app",
+  "appName": "Fly High Institute",
+  "webDir": "public",
+  "server": {
+    "url": "https://fly-high-institute-1.vercel.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
